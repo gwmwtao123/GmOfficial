@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GMOfficial</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #222;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, #000000, #1a1a1a);
+    color: #fff;
+    padding: 18px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00b4ff;
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.hero button {
+    padding: 14px 30px;
+    font-size: 16px;
+    border: none;
+    background: #00b4ff;
+    color: #000;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #0091cc;
+}
+
+/* ===== SECTION ===== */
+section {
+    padding: 70px 40px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #666;
+}
+
+/* ===== CARDS ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+    background: #111;
+    color: #fff;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.contact button {
+    width: 100%;
+    padding: 14px;
+    background: #00b4ff;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="navbar">
+        <div class="logo">GMOfficial</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Welcome to GMOfficial</h1>
+        <p>Driving innovation, performance, and trust into the future of mobility.</p>
+        <button onclick="scrollToSection('about')">Explore More</button>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="section-title">
+        <h2>About Us</h2>
+        <p>Who we are & what we do</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>Innovation</h3>
+            <p>We design next-generation automotive and digital solutions.</p>
+        </div>
+        <div class="card">
+            <h3>Quality</h3>
+            <p>Premium standards with reliable performance.</p>
+        </div>
+        <div class="card">
+            <h3>Trust</h3>
+            <p>Millions trust GMOfficial worldwide.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+        <p>What we offer</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>Automotive Solutions</h3>
+            <p>Smart vehicles and mobility systems.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Platforms</h3>
+            <p>Connected apps and smart integrations.</p>
+        </div>
+        <div class="card">
+            <h3>Customer Support</h3>
+            <p>24/7 global assistance.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>We’d love to hear from you</p>
+    </div>
+
+    <form onsubmit="return sendMsg()">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 GMOfficial. All Rights Reserved.</p>
+</footer>
+
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+function sendMsg() {
+    alert("Message sent successfully!");
+    return false;
+}
+</script>
+
+</body>
+  </html>
